@@ -1,0 +1,33 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "export": "nuxt build && powershell -Command \"if (Test-Path deploy) { Remove-Item -Recurse -Force deploy }; New-Item -ItemType Directory -Path deploy; Copy-Item -Recurse .output/public/* deploy/\"",
+    "dev": "nuxt dev",
+    "start": "nuxt start",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "@vite-pwa/nuxt": "^1.0.0",
+    "@vueuse/motion": "^2.2.6",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "nuxt": "^3.19.2",
+    "sweetalert2": "^11.6.13",
+    "vue": "latest",
+    "vue-router": "latest"
+  },
+  "devDependencies": {
+    "@nuxtjs/robots": "^5.4.0",
+    "@nuxtjs/sitemap": "^7.4.3",
+    "@types/google.maps": "^3.58.1",
+    "sass": "^1.87.0",
+    "vite-plugin-vuetify": "^2.1.0",
+    "vuetify": "^3.7.0-beta.1"
+  }
+}
