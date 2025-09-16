@@ -1,52 +1,85 @@
 <template>
   <v-container class="py-12 text-center">
-    <h1 class="text-h4 font-weight-bold mb-4">Contact Us</h1>
-    <p class="mb-8">Reach out to us directly through any of the options below:</p>
+    <h1 class="text-h4 font-weight-bold text-gray-900 mb-2 text-gradient">
+      SCHEDULE NOW
+    </h1>
+    <p class="mb-8">
+      Reach out to us directly through any of the options below:
+    </p>
 
-    <div class="d-flex flex-wrap justify-center" style="gap: 24px;">
-      <!-- Socials -->
+    <div class="d-flex flex-column align-center" style="gap: 16px">
       <a
-        v-for="(icon, index) in icons"
+        v-for="(item, index) in contactItems"
         :key="index"
-        :href="icon.link"
+        :href="item.link"
         target="_blank"
         rel="noopener"
-        class="d-flex flex-column align-center text-decoration-none"
+        class="contact-link"
+        :style="{ background: item.color }"
       >
-        <img :src="getSvg(icon.name)" width="40" height="40" :alt="icon.name" />
-        <span class="mt-2 text-body-2">{{ icon.label }}</span>
-      </a>
+        <!-- Vuetify Icon -->
+        <v-icon size="28" class="link-icon">{{ item.icon }}</v-icon>
 
-      <!-- Email -->
-      <a
-        href="mailto:support@example.com"
-        class="d-flex flex-column align-center text-decoration-none"
-      >
-        <v-icon size="40" color="primary">mdi-email</v-icon>
-        <span class="mt-2 text-body-2">Email</span>
-      </a>
-
-      <!-- Phone -->
-      <a
-        href="tel:+11234567890"
-        class="d-flex flex-column align-center text-decoration-none"
-      >
-        <v-icon size="40" color="primary">mdi-phone</v-icon>
-        <span class="mt-2 text-body-2">Phone</span>
+        <span class="link-label">{{ item.label }}</span>
       </a>
     </div>
   </v-container>
 </template>
 
 <script setup>
-const icons = [
-  { name: "icons8-facebook", label: "Facebook", link: "https://www.facebook.com/profile.php?id=61576619556619" },
-  { name: "icons8-telegram", label: "Telegram", link: "https://t.me/OneDash168" },
-  { name: "icons8-instagram", label: "Instagram", link: "https://www.instagram.com/onedash_kh?igsh=MWl1N2ZveGJwNjhjbQ==" },
-  { name: "icons8-whatsapp", label: "WhatsApp", link: "https://api.whatsapp.com/message/3CPARDI7EEZTJ1?autoload=1&app_absent=0" },
+const contactItems = [
+  {
+    label: "Telegram",
+    link: "https://t.me/OneDash168",
+    icon: "mdi-telegram",
+    color: "#2AABEE",
+  },
+  {
+    label: "WhatsApp",
+    link: "https://api.whatsapp.com/message/3CPARDI7EEZTJ1?autoload=1&app_absent=0",
+    icon: "mdi-whatsapp",
+    color: "#25D366",
+  },
+  {
+    label: "Messenger",
+    link: "https://m.me/61576619556619",
+    icon: "mdi-facebook-messenger",
+    color: "linear-gradient(90deg, #0078FF, #00C6FF)",
+  },
 ];
-
-function getSvg(name) {
-  return `/icons/${name}.svg`;
-}
 </script>
+
+<style scoped>
+.contact-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 350px;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.contact-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.link-label {
+  width: 100%;
+  text-align: center;
+}
+
+.link-icon {
+  position: absolute;
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+}
+</style>
