@@ -36,7 +36,7 @@
                 <li class="text-body-2 mb-1">✅ We sort the color for you</li>
                 <!-- <li class="text-body-2 mb-1">✅ Most Affordable price in town</li> -->
                 <li class="text-body-2 mb-1">✅ No upfront payment needed. Pay on delivery</li>
-                <li class="text-body-2 ">✅ Pickup and deliver to your Hotel, Apartment, or Home</li>
+                <li class="text-body-2 ">✅ Free pickup and delivery from 5kg</li>
               </ul>
             </div>
             <div>

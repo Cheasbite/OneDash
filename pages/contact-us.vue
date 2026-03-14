@@ -5,6 +5,7 @@
     </h1>
     <p class="mb-8">
       Reach out to us directly through any of the options below:
+      
     </p>
 
     <div class="d-flex flex-column align-center" style="gap: 16px">
@@ -18,7 +19,7 @@
         :style="{ background: item.color }"
       >
         <!-- Vuetify Icon -->
-        <v-icon size="28" class="link-icon">{{ item.icon }}</v-icon>
+        <v-icon :icon="item.icon" size="28" class="link-icon"></v-icon>
 
         <span class="link-label">{{ item.label }}</span>
       </a>
@@ -28,10 +29,11 @@
 
 <script setup>
 const contactItems = [
-  {
+   {
     label: "Telegram",
     link: "https://t.me/OneDash168",
-    icon: "mdi-telegram",
+    icon: "mdi-send",
+    
     color: "#2AABEE",
   },
   {
