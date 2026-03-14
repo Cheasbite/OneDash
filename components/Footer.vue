@@ -50,7 +50,7 @@
       <v-divider class="my-2"></v-divider>
 
       <div class="text-caption text-center">
-        © 2024 OneDashCambodia
+        © {{ new Date().getFullYear() }} OneDashCambodia. All rights reserved.
       </div>
 
     </v-container>
