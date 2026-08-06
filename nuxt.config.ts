@@ -14,6 +14,7 @@ export default defineNuxtConfig({
     transpile: ["vuetify"],
   },
   modules: [
+    "@vercel/analytics",
     [
       "@nuxtjs/robots",
       {

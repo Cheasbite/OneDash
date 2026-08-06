@@ -1,6 +1,9 @@
 <template>
   <div class="d-flex justify-center mb-6" id="laundry-pickup">
-    <p class="text-h5 text-gradient text-md-h4 text-sm-h5 text-xs-h5 font-weight-bold text-gray-900" id="express-delivery">
+    <p
+      class="text-h5 text-gradient text-md-h4 text-sm-h5 text-xs-h5 font-weight-bold text-gray-900"
+      id="express-delivery"
+    >
       How Our Laundry Service Works
     </p>
   </div>
@@ -10,17 +13,17 @@
       <v-col cols="12" md="10">
         <v-row align="start" justify="center">
           <v-col
-              cols="12"
-              md="3"
-              sm="6"
-              xs="12"
-              v-for="(service, index) in services"
-              :key="index"
-              class="service-col pa-4"
+            cols="12"
+            md="3"
+            sm="6"
+            xs="12"
+            v-for="(service, index) in services"
+            :key="index"
+            class="service-col pa-4"
           >
             <!-- IMAGE -->
             <div class="icon-wrapper">
-              <img :src="service.img" class="service-img" :alt="service.alt"/>
+              <img :src="service.img" class="service-img" :alt="service.alt" />
             </div>
 
             <!-- TEXT BLOCK -->
@@ -38,30 +41,30 @@
 <script setup>
 const services = [
   {
-    img: '/our_services/9.png',
-    alt: 'Book a collection',
-    title: 'Book a collection',
-    text: "Just in seconds, you will get a price estimate and our driver will pick up the laundry according to the selected time slot."
+    img: "/our_services/9.png",
+    alt: "Book a collection",
+    title: "Book a collection",
+    text: "Just send us your location either on WhatsApp, Telegram, or Messenger, our team will arrange the driver for you.",
   },
   {
-    img: '/our_services/6.png',
-    alt: 'Our driver collects',
-    title: 'Our driver collects',
-    text: "We'll collect the laundry directly from you or the hotel receptionist."
+    img: "/our_services/onedash=bike.jpg",
+    alt: "Our driver collects",
+    title: "Our driver collects",
+    text: "We'll collect the laundry directly from you or the hotel receptionist.",
   },
   {
-    img: '/our_services/7.png',
-    alt: 'Our team cleans',
-    title: 'Our team cleans',
-    text: "Your laundry is taken care of and cleaned by professional cleaners."
+    img: "/our_services/onedash-machine.PNG",
+    alt: "Our team cleans",
+    title: "Our team cleans",
+    text: "Your laundry is taken care of and cleaned by professional cleaners.",
   },
   {
-    img: '/our_services/8.png',
-    alt: 'Our driver delivers',
-    title: 'Our driver delivers',
-    text: "Your laundry is delivered back to you fresh and clean."
-  }
-]
+    img: "/banners/onedash-shirt.PNG",
+    alt: "Our driver delivers",
+    title: "Our driver delivers",
+    text: "We can leave the fresh-laundry at the reception for you. Or you can pickup from our driver directly.",
+  },
+];
 </script>
 
 <style scoped>
@@ -113,4 +116,3 @@ const services = [
   }
 }
 </style>
-  
