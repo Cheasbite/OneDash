@@ -1,1 +1,0 @@
-import{k as s,l as a,m as o,q as r,s as u}from"#entry";function i(e){const t=e||a();return t?.ssrContext?.head||t?.runWithContext(()=>{if(o())return r(u)})}function x(e,t={}){const n=i(t.nuxt);if(n)return s(e,{head:n,...t})}export{x as u};

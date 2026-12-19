@@ -1,0 +1,1 @@
+import{m as s,p as a,q as o,s as r,v as u}from"./CCuvg4w6.js";function i(e){const t=e||a();return t?.ssrContext?.head||t?.runWithContext(()=>{if(o())return r(u)})}function x(e,t={}){const n=i(t.nuxt);if(n)return s(e,{head:n,...t})}export{x as u};
