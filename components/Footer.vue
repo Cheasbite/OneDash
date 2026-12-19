@@ -26,7 +26,7 @@
               v-for="section in sections"
               :key="section.title"
               cols="6"
-              md="4"
+              md="3"
             >
               <p class="text-caption font-weight-bold mb-1">
                 {{ section.title }}
@@ -80,6 +80,13 @@ const sections = ref([
     links: [
       { name: 'FAQs', link: '/#frequently-questions' },
       { name: 'Contact', link: '/support#contact-us' },
+    ],
+  },
+  {
+    title: 'Legal',
+    links: [
+      { name: 'Privacy Policy', link: '/privacy-policy' },
+      { name: 'Terms of Service', link: '/terms-of-service' },
     ],
   },
 ])
