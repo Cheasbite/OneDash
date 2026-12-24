@@ -1,0 +1,1 @@
+import{p as s,q as a,s as o,v as r,x as u}from"./BumoSlXG.js";function i(e){const t=e||a();return t?.ssrContext?.head||t?.runWithContext(()=>{if(o())return r(u)})}function c(e,t={}){const n=i(t.nuxt);if(n)return s(e,{head:n,...t})}export{c as u};
